@@ -1,1 +1,89 @@
-# venerax-sources
+# VeneraX 个人漫画源
+
+这是按原配置包筛选的 VeneraX 订阅索引，收录 47 个源标识。
+每个标识保留一条订阅记录。条目使用第三方仓库的公开脚本地址，
+发布文件只需上传这里的 `index.json` 和 `README.md`。
+
+## 发布与导入
+
+1. 在自己的 GitHub 账号下创建仓库，例如 `venerax-sources`。
+2. 将本压缩包内的两个文件上传到仓库的 `main` 分支根目录。
+3. 在 VeneraX 打开「漫画源 → 漫画源仓库 → 添加仓库」，粘贴下列格式的地址并刷新。
+4. 在列表里按需安装。已有同标识的源可以继续用原版本。
+
+```text
+https://raw.githubusercontent.com/<GitHub用户名>/venerax-sources/main/index.json
+```
+
+普通 GitHub Raw 地址需要客户端能够直接读取该索引。
+
+## 收录规则与更新
+
+同标识优先采用 Vensrc 主订阅，其次采用 Handahao，最后使用 zmf678 补缺。
+选定记录经过脚本下载和标识、版本匹配检查。部分链接固定到提交，其余脚本来自上游主分支。
+更新此仓库时，先核对新的上游脚本，再一并修改条目的版本和 URL。
+VeneraX 能从此文件查询源版本，文件本身需要仓库维护者刷新。
+
+普通版本已覆盖的重制、多域或分流变体沿用对应基础条目，
+部分日文、英文和多语言站点从本索引省去。
+漫画家（热韩漫）、松子漫画、污漫天堂及需要登录、收藏或评论的拷贝漫画网页版，
+可从原配置包或「VeneraX 精简补充源」单独安装。
+
+顶漫画、Kavita、Komiic、MangaDex、漫蛙吧、漫网在此索引中的版本号低于原配置包。
+如果已经安装并使用正常，可保留现装脚本。
+
+## 来源
+
+- [Vensrc](https://github.com/laincat/vensrc)（10）
+- [Handahao](https://github.com/handahao666-boop/venera_comic_source)（21）
+- [zmf678](https://github.com/zmf678/venera-sources)（16）
+
+| 漫画源 | 标识 | 版本 | 索引来源 |
+| --- | --- | --- | --- |
+| A漫 | `aman8` | 1.0.0 | zmf678 |
+| 百合会 | `baihehui` | 1.0.0 | Handahao |
+| 包子漫画 | `baozi` | 1.2.2 | Handahao |
+| 嗶哩漫畫 | `bilimanga` | 1.2.7 | Handahao |
+| CCC追漫台 | `ccc` | 1.0.1 | Handahao |
+| comick | `comick` | 1.3.0 | Vensrc |
+| 拷贝漫画 | `copy_manga` | 1.7.2 | Handahao |
+| CosplayTele | `cosplaytele` | 1.7.0 | Vensrc |
+| 丁漫画 | `dingmanhua` | 1.0.0 | zmf678 |
+| 动漫屋 | `dm5` | 7.0.3 | Vensrc |
+| 动漫啦 | `dongman_la` | 1.0.5 | Handahao |
+| ehentai | `ehentai` | 1.2.0 | Vensrc |
+| 飞翔漫画 | `ffppt` | 1.0.8 | Handahao |
+| 4KHD | `fourkhd` | 2.0.7 | Vensrc |
+| 古风漫画 | `GfmhApp` | 1.3.0 | Handahao |
+| GoDa漫画 | `goda` | 1.2.1 | Handahao |
+| 瓜子漫画 | `guazimanhua` | 1.0.4 | Handahao |
+| H-Comic | `hcomic` | 1.0.0 | zmf678 |
+| hitomi.la | `hitomi` | 1.1.2 | zmf678 |
+| 热辣漫画 | `hot_manga` | 1.0.0 | zmf678 |
+| 爱看漫 | `ikmmh` | 3.0.1 | zmf678 |
+| jcomic.net | `jcomic` | 1.0.0 | zmf678 |
+| 禁漫天堂 | `jm` | 1.9.4 | Vensrc |
+| Kavita | `kavita` | 1.0.0 | zmf678 |
+| Komga | `komga` | 1.0.0 | zmf678 |
+| Komiic | `Komiic` | 1.0.8 | Handahao |
+| 来漫画（分流） | `laimanhua_split` | 1.2.1 | Handahao |
+| Lanraragi | `lanraragi` | 1.2.3 | zmf678 |
+| 51漫画 | `manga51` | 1.2.0 | Handahao |
+| MangaDex | `manga_dex` | 1.1.1 | Handahao |
+| 漫画柜 | `ManHuaGui` | 1.2.3 | Vensrc |
+| 漫画人 | `manhuaren` | 1.0.1 | Vensrc |
+| 香蕉漫画 | `manhuauo_banana_v2` | 1.0.3 | Handahao |
+| 漫蛙吧 | `manwaba` | 1.1.3 | Handahao |
+| 漫网 | `manwang` | 1.2.0 | Handahao |
+| 漫画1234 | `mh1234` | 1.4.3 | zmf678 |
+| 18漫画 | `mh18` | 1.0.0 | zmf678 |
+| 漫小肆 | `mxs` | 1.0.0 | zmf678 |
+| MYCOMIC | `mycomic` | 1.2.0 | Vensrc |
+| nhentai | `nhentai` | 1.1.1 | Vensrc |
+| Picacg | `picacg` | 1.0.6 | zmf678 |
+| 如漫画 | `rumanhua` | 2.4.1 | zmf678 |
+| W漫画 | `wmanhua` | 1.0.3 | Handahao |
+| 紳士漫畫 | `wnacg` | 1.0.6 | zmf678 |
+| 优酷漫画 (修复版) | `ykmh` | 1.0.7 | Handahao |
+| 再漫画 | `zaimanhua` | 1.0.2 | Handahao |
+| zero搬运网 | `zerobyw33` | 1.2.0 | Handahao |
