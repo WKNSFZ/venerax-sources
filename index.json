@@ -22,6 +22,14 @@
     "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/komiic_dual.js"
   },
   {
+    "name": "Mangabz",
+    "key": "mangabz",
+    "version": "1.0.0",
+    "fileName": "mangabz.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/mangabz.js",
+    "minAppVersion": "1.6.3"
+  },
+  {
     "name": "包子漫画",
     "key": "baozi",
     "version": "1.2.2",
@@ -34,6 +42,14 @@
     "version": "1.2.1",
     "fileName": "goda.js",
     "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/goda.js"
+  },
+  {
+    "name": "泰拉记事社",
+    "key": "terrahistoricus",
+    "version": "1.0.1",
+    "fileName": "terrahistoricus.js",
+    "url": "https://raw.githubusercontent.com/handahao666-boop/venera_comic_source/main/terrahistoricus.js",
+    "minAppVersion": "1.6.3"
   },
   {
     "name": "动漫屋",

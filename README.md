@@ -1,6 +1,6 @@
 # VeneraX 个人漫画源
 
-这是按原配置包筛选的 VeneraX 订阅索引，收录 47 个源标识。
+这是按原配置包筛选的 VeneraX 订阅索引，收录 49 个源标识。
 每个标识保留一条订阅记录。条目使用第三方仓库的公开脚本地址，
 发布文件只需上传这里的 `index.json` 和 `README.md`。
 
@@ -35,7 +35,7 @@ VeneraX 能从此文件查询源版本，文件本身需要仓库维护者刷新
 ## 来源
 
 - [Vensrc](https://github.com/laincat/vensrc)（10）
-- [Handahao](https://github.com/handahao666-boop/venera_comic_source)（21）
+- [Handahao](https://github.com/handahao666-boop/venera_comic_source)（23）
 - [zmf678](https://github.com/zmf678/venera-sources)（16）
 
 | 漫画源 | 标识 | 版本 | 索引来源 |
@@ -43,8 +43,10 @@ VeneraX 能从此文件查询源版本，文件本身需要仓库维护者刷新
 | 漫画柜 | `ManHuaGui` | 1.2.3 | Vensrc |
 | 拷贝漫画 | `copy_manga` | 1.7.2 | Handahao |
 | Komiic | `Komiic` | 1.0.8 | Handahao |
+| Mangabz | `mangabz` | 1.0.0 | Handahao |
 | 包子漫画 | `baozi` | 1.2.2 | Handahao |
 | GoDa漫画 | `goda` | 1.2.1 | Handahao |
+| 泰拉记事社 | `terrahistoricus` | 1.0.1 | Handahao |
 | 动漫屋 | `dm5` | 7.0.3 | Vensrc |
 | 漫画人 | `manhuaren` | 1.0.1 | Vensrc |
 | 瓜子漫画 | `guazimanhua` | 1.0.4 | Handahao |
